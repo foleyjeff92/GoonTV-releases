@@ -13,9 +13,11 @@ On a TV, the quickest way is the Downloader code **4380085**. It always gets the
 You can also get the latest `GoonTV.apk` from the **Releases** section of this page (on the
 right, or under the repo's **Releases** link).
 
-## What's new in 1.37
+## What's new in 1.55
 
-- Live TV: when the provider ends a channel's stream, it now reconnects by itself instead of leaving a black screen
+- Playback speed for films, episodes and catch-up: 0.5× to 2×, kept for the next episode. It works with Dolby sound too
+- Sleep timer: 15 minutes to 2 hours, or the end of the film, episode or programme. It asks "Still watching?" a minute before it stops
+- Where to find them: the cog in the player, the list you get by pressing Right on Live TV, or the moon button on phones
 
 Notes for every version are on the **Releases** page.
 
