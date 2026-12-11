@@ -13,11 +13,14 @@ On a TV, the quickest way is the Downloader code **4380085**. It always gets the
 You can also get the latest `GoonTV.apk` from the **Releases** section of this page (on the
 right, or under the repo's **Releases** link).
 
-## What's new in 1.55
+## What's new in 1.56
 
-- Playback speed for films, episodes and catch-up: 0.5× to 2×, kept for the next episode. It works with Dolby sound too
-- Sleep timer: 15 minutes to 2 hours, or the end of the film, episode or programme. It asks "Still watching?" a minute before it stops
-- Where to find them: the cog in the player, the list you get by pressing Right on Live TV, or the moon button on phones
+- Subscription reminder: from a week before your subscription ends (and once it has ended), a box says so. OK or Back closes it until the next day
+- 4K channels start with a few more seconds of video ready, so they don't freeze in the first minute
+- A channel that stops reconnects after 5 seconds instead of 12
+- Live TV: categories added in the last week have a small "New" tag
+- "Who's watching?" now also asks when the app starts afresh after 4 hours
+- Fixed: the app could close on a remote press in My List or Search
 
 Notes for every version are on the **Releases** page.
 
