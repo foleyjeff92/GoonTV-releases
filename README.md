@@ -13,14 +13,14 @@ On a TV, the quickest way is the Downloader code **4380085**. It always gets the
 You can also get the latest `GoonTV.apk` from the **Releases** section of this page (on the
 right, or under the repo's **Releases** link).
 
-## What's new in 1.56
+## What's new in 1.58
 
-- Subscription reminder: from a week before your subscription ends (and once it has ended), a box says so. OK or Back closes it until the next day
-- 4K channels start with a few more seconds of video ready, so they don't freeze in the first minute
-- A channel that stops reconnects after 5 seconds instead of 12
-- Live TV: categories added in the last week have a small "New" tag
-- "Who's watching?" now also asks when the app starts afresh after 4 hours
-- Fixed: the app could close on a remote press in My List or Search
+- The app opens reliably on boxes and sticks with less memory (such as a Fire TV Stick), even with tens of thousands of channels
+- Catch-up: skipping forward and back now works on every recording
+- Catch-up: Down from the day buttons goes to the programme below
+- Settings: "Show new categories" (on). Turn it off to keep categories the provider adds hidden until you pick them
+- Settings: "Delete after watching" is now on to start with
+- Settings: Right from Refresh goes to Sign out
 
 Notes for every version are on the **Releases** page.
 
