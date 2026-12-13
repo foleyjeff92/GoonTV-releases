@@ -13,14 +13,9 @@ On a TV, the quickest way is the Downloader code **4380085**. It always gets the
 You can also get the latest `GoonTV.apk` from the **Releases** section of this page (on the
 right, or under the repo's **Releases** link).
 
-## What's new in 1.58
+## What's new in 1.59
 
-- The app opens reliably on boxes and sticks with less memory (such as a Fire TV Stick), even with tens of thousands of channels
-- Catch-up: skipping forward and back now works on every recording
-- Catch-up: Down from the day buttons goes to the programme below
-- Settings: "Show new categories" (on). Turn it off to keep categories the provider adds hidden until you pick them
-- Settings: "Delete after watching" is now on to start with
-- Settings: Right from Refresh goes to Sign out
+- The app icon now fills its circle like other apps' icons on phones and newer TVs (it used to sit shrunk on a white circle)
 
 Notes for every version are on the **Releases** page.
 
