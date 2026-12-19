@@ -13,9 +13,18 @@ On a TV, the quickest way is the Downloader code **4380085**. It always gets the
 You can also get the latest `GoonTV.apk` from the **Releases** section of this page (on the
 right, or under the repo's **Releases** link).
 
-## What's new in 1.59
+## What's new in 2.0
 
-- The app icon now fills its circle like other apps' icons on phones and newer TVs (it used to sit shrunk on a white circle)
+- A completely refreshed look, on the TV and on phones, with a new logo
+- TV: a new Home page with what's on and what you were watching, and a new side menu
+- TV: one TV Guide, with what you're watching playing in the corner; Movies and Series share its bar
+- TV: new film and series pages, player bars and Settings, and menus that slide in when you hold OK
+- Phones: one header on every tab, a My GoonTV tab for your lists, downloads and settings, and menus that slide up from the bottom
+- Pause and rewind live TV, and go back to the start of a programme on catch-up channels
+- IMDb, Rotten Tomatoes and Metacritic scores, and sort by rating
+- Catch-up and films start much faster
+- Films a device can't play now say so instead of loading for ever
+- Fixed a crash on older Fire TV Sticks
 
 Notes for every version are on the **Releases** page.
 
